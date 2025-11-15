@@ -1,0 +1,16 @@
+body {
+    background-color: lightgreen;
+    font-family: 'Times New Roman', serif;
+    color: black;
+    margin: 40px;
+    line-height: 1.6;
+}
+header {
+    text-align: center;
+}
+a.back {
+    text-decoration: none;
+    color: black;
+    display: inline-block;
+    margin-top: 20px;
+}
